@@ -6,4 +6,4 @@ Update README with installation instructions
 
 ## Updated
 
-2026-12-07 09:09:16 UTC
+2026-12-08 11:25:08 UTC
